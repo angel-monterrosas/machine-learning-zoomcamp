@@ -1,0 +1,19 @@
+{
+  "student": "Angel Uriel Monterrosas Gonzalez",
+  "homework": "Homework 9 - Serverless Deep Learning",
+  "course": "ML Zoomcamp 2026",
+  "timestamp": "2026-12-07T15:53:36.842567",
+  "answers": {
+    "Q1_output_node_name": "output",
+    "Q2_target_size": "200x200",
+    "Q3_first_value_R_channel": -1.056,
+    "Q4_local_onnx_probability": 0.728,
+    "Q5_docker_base_image": "public.ecr.aws/lambda/python:3.13",
+    "Q6_container_probability": 0.728
+  },
+  "notes": {
+    "Q3": "Value of tensor[0,0,0,0] after prepare_image. Grader tolerance: +/- 0.01.",
+    "Q4": "Probability of the straight class using ONNX Runtime on CPU. Tolerance: +/- 0.02.",
+    "Q6": "Probability returned by the local Lambda container. Must match Q4."
+  }
+}
