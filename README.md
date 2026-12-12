@@ -31,6 +31,9 @@ machine-learning-zoomcamp/
 │   └── hw5/                 # Week 5: Deploying Machine Learning Models  
 │   └── hw6/                 # Week 6: Decision Trees and Ensemble Learning
 │   └── hw7/                 # Week 7: Midterm Project
+│   └── hw8/                 # Week 8: Neural Networks and Deep Learning
+│   └── hw9/                 # Week 9: Serverless Deep Learning
+│   └── hw10/                # Week 10: Kubernetes and Model Serving
 ├── models/                  # Trained models (.bin, .pkl, .onnx)
 ├── notebooks/               # Experimental notebooks
 └── notes/                   # Personal study notes and summaries
@@ -50,8 +53,8 @@ machine-learning-zoomcamp/
 | **06** | Decision Trees & Ensemble Learning    | [HW 06](./homework/hw6/)             | ✅  Completed     |
 | **07** | Midterm Project                       | [HW 07](./homework/Midterm_Project/) | ✅  Completed     |
 | **08** | Neural Networks & Deep Learning       | HW 08                                | ⏳ Pending    |
-| **09** | Serverless Deep Learning              | HW 09                                | ⏳ Pending    |
-| **10** | Kubernetes                            | HW 10                                | ⏳ Pending    |
+| **09** | Serverless Deep Learning              | [HW 09](./homework/hw9/)             |  ✅  Completed    |
+| **10** | Kubernetes                            | [HW 10](./homework/hw10/)            |  ✅  Completed     |
 
 ---
 
